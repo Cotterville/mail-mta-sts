@@ -1,5 +1,5 @@
 version: STSv1
 mode: enforce
-mx: mx1.forwardemail.net
-mx: mx2.forwardemail.net
-max_age: 14400
+mx: us1-smtp.messagingengine.com 
+mx: us2-smtp.messagingengine.com
+max_age: 3600
